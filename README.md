@@ -1,6 +1,6 @@
 ### Johan Andrés Villada Valencia
 
-Systems Engineering student at Universidad Autónoma de Manizales (Colombia) and Computer Programming Technician. I build full-stack web applications, backend APIs, and relational/NoSQL database systems.
+Systems Engineering student at Universidad Autónoma de Manizales (Colombia) and Computer Programming Technician, building software since 2022. Focused on full-stack web applications, backend APIs, and relational/NoSQL database systems.
 
 ---
 
@@ -33,4 +33,4 @@ Systems Engineering student at Universidad Autónoma de Manizales (Colombia) and
 
 ---
 
-Manizales, Colombia · [johanvv808@gmail.com](mailto:johanvv808@gmail.com)
+Manizales, Colombia · [johanvv808@gmail.com](mailto:johanvv808@gmail.com) <!-- · [Portfolio](https://your-portfolio.com) -->
